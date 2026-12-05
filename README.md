@@ -22,12 +22,12 @@ The package introduces two simple enums: `EColour` and `EEffect`.
 `cprint` is the only function that differs from `print` in terms of number or arguments required, so this example will focus on that:
 
 ```python
-    from hueprint import cprint
-    from hueprint.types import EColour, EEffect
+from hueprint import cprint
+from hueprint.types import EColour, EEffect
 
-    text = "Hello, World!"
-    colour = EColour.CYAN
-    effect = EEffect.ITALIC
+text = "Hello, World!"
+colour = EColour.CYAN
+effect = EEffect.ITALIC
 
-    cprint(text, colour, effect)  # This will print the specified text in cyan and italic.
+cprint(text, colour, effect)  # This will print the specified text in cyan and italic.
 ```
